@@ -32,7 +32,7 @@ $$
 Ahora sus resultados divídelos:
 
 $$ 
-v = \Delta r / \Delta t
+v = \frac\Delta r / \Delta t
 $$
 
 Ósea, la formula mas importante de M.R.U se ve tal así:
