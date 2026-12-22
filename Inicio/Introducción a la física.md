@@ -41,7 +41,7 @@ Para lo cual se establecieron 7 medidas principales:
 - Intensidad luminosa: Candela (cd).
 A partir de estas medidas nacieron otras medidas derivadas del SI, tales como:
 - Velocidad: v $\rightarrow$ m/s
-- Aceleración: a $\rightarrow$ m/$s^2$
+- Aceleración: a $\rightarrow$ $m/s^2$
 - Frecuencia: Hertz (Hz)
 - Potencia: watt (W)
 - Presión: N/$m^2$ (Pa)
