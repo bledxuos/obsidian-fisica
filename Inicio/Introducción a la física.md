@@ -173,8 +173,11 @@ $$
 \vec{AB} = (\vec{AB}, \theta)
 $$
 
+
 $$
-\vec{V} = (\vec {V}, \theta) $$
+\vec{V} = (\vec {V}, \theta)
+$$
+
 ## Operaciones con vectores
 ### Vectores libres
 #### Suma y multiplicaciones
