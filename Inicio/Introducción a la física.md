@@ -28,7 +28,7 @@ En conclusión: La rama de la fisica es el estudio de las mecanicas del mundo, d
 
 # Conceptos basicos
 ## Unidades de medida
-Son aquellas unidades que nos permiten medir las cosas que nos rodean, la energia, la velocidad, la luz, el sonido, etc. 
+Son aquellas unidades que nos permiten medir las cosas que nos rodean, la energía, la velocidad, la luz, el sonido, etc. 
 
 El Sistema Internacional de Unidades (SI) se creo con el fin de que todas las personas puedan medir las cosas con un mismo estandar de medida, evitando asi las confusiones al momento de medir, ya que anteriormente se usaban medidas completamente desiguales que generaban fallos en las medidas, dando asi origen a un sistema de medidas estandar para evitar ese tipo de problemas.
 Para lo cual se establecieron 7 medidas principales:
