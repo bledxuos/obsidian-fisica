@@ -108,7 +108,7 @@ $$
 10^x
 $$
 
-Donde x representa la cantidad de numeros que hay, 4, 5, 6...
+Donde x representa la cantidad de números que hay, 4, 5, 6...
 Si es inferior a la unidad se agrega un - a la potencia:
 
 $$ 
