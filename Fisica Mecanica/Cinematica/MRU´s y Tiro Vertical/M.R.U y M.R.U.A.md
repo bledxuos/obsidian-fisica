@@ -122,7 +122,9 @@ Nos dice la velocidad final según el tiempo dado, su grafica es lineal, donde m
 Dentro de su grafico, al sacar $\Delta$m/s y $\Delta$t sale la tangente del grafico que da la variación de velocidad sobre la variación del tiempo, siendo así su pendiente.
 
 Agregando que la ecuación de velocidad y aceleración son las mismas pero con despejes diferentes: Si despejas a de la ecuación de velocidad, tendrás la ecuación de la aceleración, lo mismo se aplica si despejas la velocidad final de la ecuación de aceleración.
+
 ### Ecuación complementaria
+
 $$ v_f^2 - v_0^2 = 2a (\Delta x)  $$
 Esta no es una ecuación horaria ya que no se esta contemplando el tiempo, siendo útil ya que en caso de que no lo necesites o no lo quieras calcular el tiempo, la puedes usar sin ningún problema, por eso mismo se le dice complementaria, nace de la ecuación de velocidad y posición, ya que al despejar el tiempo te da eso.
 ### distancia total recorrida
