@@ -24,8 +24,9 @@ $$
 $$ 
 
 Y la diferencia entre la variable tiempo:
+
 $$
-\Delta t = t_f - t_i 
+\Delta t = t_f - t_i
 $$
 Ahora sus resultados divídelos:
 $$ 
