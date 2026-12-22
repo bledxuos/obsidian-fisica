@@ -104,6 +104,7 @@ Lo mismo se hace cuando se *baja*, pero en ese caso se *multiplica* tal que así
 ### Notación científica
 Si la unidad supera las 5 cifras se usa una expresión potencial para no escribir una gran cantidad de números:
 Si es superior a la unidad se deja como 
+
 $$
 10^x
 $$
