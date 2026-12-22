@@ -7,8 +7,8 @@ Para lo cual:
 ## Velocidad
 En el M.R.U la velocidad del cuerpo siempre es constante entonces su velocidad inicial será igual. Su unidad de medida en el S.I es metro por segundo (m/s).
 Su formula es:
-$$ 
-v = v_o = cte 
+$$
+v = v_o = cte
 $$
 Donde:
 - v: Es la velocidad.
