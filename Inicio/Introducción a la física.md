@@ -44,7 +44,7 @@ A partir de estas medidas nacieron otras medidas derivadas del SI, tales como:
 - Aceleración: a $\rightarrow$ $m/s^2$
 - Frecuencia: Hertz (Hz)
 - Potencia: watt (W)
-- Presión: N/$m^2$ (Pa)
+- Presión: $N/m^2$ (Pa)
 - Energía de trabajo: N $\cdot$ M (J) 
 El sistema internacional usa unos prefijos que nos sirven para lograr abreviar la cantidad de la magnitud:
 
