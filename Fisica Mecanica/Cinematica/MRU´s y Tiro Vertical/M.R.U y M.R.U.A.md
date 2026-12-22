@@ -125,7 +125,8 @@ Agregando que la ecuación de velocidad y aceleración son las mismas pero con d
 
 ### Ecuación complementaria
 
-$$ v_f^2 - v_0^2 = 2a (\Delta x)  $$
+$$
+v_f^2 - v_0^2 = 2a (\Delta x)  $$
 Esta no es una ecuación horaria ya que no se esta contemplando el tiempo, siendo útil ya que en caso de que no lo necesites o no lo quieras calcular el tiempo, la puedes usar sin ningún problema, por eso mismo se le dice complementaria, nace de la ecuación de velocidad y posición, ya que al despejar el tiempo te da eso.
 ### distancia total recorrida
 Adicional, una forma mas sencilla de sacar la distancia total recorrida es sacando el área de la figura que se forme en el grafico:
