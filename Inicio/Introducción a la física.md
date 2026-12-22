@@ -140,8 +140,8 @@ Son aquellas unidades que si **tienen una direccion** y sentido, ademas de ser a
 - campo eléctrico o magnético 
 Las magnitudes vectoriales son representadas con una flecha encima de la magnitud: $\vec{v}$. 
 La representación de dichos vectores tiene 2 partes:
-	1. El modulo: Este es el valor absoluto del vectorial ($|\vec{v}|$), es prácticamente que tanta magnitud o longitud tiene dicho vector.
-	2. Dirección: Es la orientación del vector, te indica cual es la dirección geoespacial que tiene dicho vector. 
+1. El modulo: Este es el valor absoluto del vectorial ($|\vec{v}|$), es prácticamente que tanta magnitud o longitud tiene dicho vector.
+	1. Dirección: Es la orientación del vector, te indica cual es la dirección geoespacial que tiene dicho vector. 
 		De la dirección tendremos el modulo, ya que al momento de formarse el vector se formaran 2 submódulos:
 		$\vec {A}$. Sigue la dirección del eje Y.
 		$\vec {B}$. Sigue la dirección del eje X.
