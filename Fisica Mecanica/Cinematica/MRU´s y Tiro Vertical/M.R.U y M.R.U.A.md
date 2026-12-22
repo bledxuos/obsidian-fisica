@@ -53,6 +53,7 @@ Si por ejemplo la persona recorrió 3 m en los primeros 2 segundos y otros 2 seg
 $$
 v_{media}= \frac {0m}{4s} = 0 \frac{m}{s}
 $$
+
 Lo mismo se aplica para los diferentes casos: Si recorre 10m en los primeros 3s y después de 2s recorre otros 3s, se vería así:
 $$  v_{media}= \frac {12m}{6s} =  2\frac{m}{s} $$
 ## Posición
