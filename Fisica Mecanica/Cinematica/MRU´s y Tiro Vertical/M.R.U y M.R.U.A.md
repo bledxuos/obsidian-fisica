@@ -139,7 +139,8 @@ Adicional, una forma mas sencilla de sacar la distancia total recorrida es sacan
 Saca el area las dos figuras (o las figuras que se formen) y luego sumalas, así obtendras la distancia total recorrida:
 
 $$
-\Delta x = \text {Area}1 + \text {Area}2 $$
+\Delta x = \text {Area}1 + \text {Area}2
+$$
 
 ## Graficas
 ### De velocidad
