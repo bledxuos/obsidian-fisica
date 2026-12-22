@@ -57,10 +57,12 @@ $$  v_{media}= \frac {12m}{6s} =  2\frac{m}{s} $$
 Su unidad de medida en el S.I. es el metro (m) y se consigue por medio de la siguiente expresión:
 
 $$
-x= x_0 + v\cdot t $$
+x= x_0 + v\cdot t
+$$
+
 Donde:
-$x_0$: Es la posición inicial.
-v: Es la velocidad que tiene el cuerpo durante su movimiento.
+-$x_0$: Es la posición inicial.
+-v: Es la velocidad que tiene el cuerpo durante su movimiento.
 t: Es el intervalo de tiempo por el cual se mueve el cuerpo. A veces este ==intervalo== también puede ser representado con delta ($\Delta$) Tal que así: $$ x= x_0 + v \cdot \Delta  t $$
 Si se va a usar la formula se tiene en cuenta el signo, siendo su signo igual a su dirección (positiva o negativa).
 La posición se representa también con la letra "r" en **función del tiempo** (t)
