@@ -203,7 +203,7 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 1. Si el numero es # = 0: El vector es nulo o su punto de origen y punto extremo son el mismo punto de origen.
 2. Si el numero es # > 0: La longitud del vector se vera duplicada en base al numero, es decir, si se tiene 2$\vec {a}$, su longitud será 2 veces mas grande.
 3. Si el numero es # < 0: La orientación del vector se vera invertida o estará en dirección contraria, por ejemplo: -2$\vec {a}$.
-	1. Si se tiene una fracción: Es como el segundo y tercer punto, solo que la longitud se ve afectada por la fracción y en caso de ser negativa, se aplica el tercer punto. Por ejemplo: $\frac {1}{2} \cdot \vec {a}$.
+   4. Si se tiene una fracción: Es como el segundo y tercer punto, solo que la longitud se ve afectada por la fracción y en caso de ser negativa, se aplica el tercer punto. Por ejemplo: $\frac {1}{2} \cdot \vec {a}$.
 	![[MVL]]
 
 ---
