@@ -165,6 +165,7 @@ $$
 $$
 \vec{AB} = \vec{V}
 $$
+
 Donde AB es la magnitud del vector:
 $\therefore$ La pareja ($\vec{AB}$, $\theta$) o (V, $\theta$) se les llama representacion polar del vector:
 $$ \vec{AB} = (\vec{AB}, \theta) $$
