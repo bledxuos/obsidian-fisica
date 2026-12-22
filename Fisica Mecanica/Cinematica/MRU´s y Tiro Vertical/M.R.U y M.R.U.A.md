@@ -55,7 +55,9 @@ $$  v_{media}= \frac {12m}{6s} =  2\frac{m}{s} $$
 ## Posición
 
 Su unidad de medida en el S.I. es el metro (m) y se consigue por medio de la siguiente expresión:
-$$ x= x_0 + v\cdot t $$
+
+$$
+x= x_0 + v\cdot t $$
 Donde:
 $x_0$: Es la posición inicial.
 v: Es la velocidad que tiene el cuerpo durante su movimiento.
