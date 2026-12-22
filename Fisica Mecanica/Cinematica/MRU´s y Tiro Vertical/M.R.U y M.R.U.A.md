@@ -96,7 +96,12 @@ $$
 $$
 
 Si el valor durante el movimiento es 0, es por qué la velocidad siempre es constante.
-En aquellos casos en donde la posición inicial es cero ($x_o$ = 0), la distancia recorrida y la posición serán iguales y su valor será: $$ s = v * t $$
+En aquellos casos en donde la posición inicial es cero ($x_o$ = 0), la distancia recorrida y la posición serán iguales y su valor será: 
+
+$$
+s = v * t
+$$
+
 ### Posición
 $$ x = x_0 + v_0t + \frac {1}{2}at^2 $$
 Nos permite saber la posición de un objeto en función del tiempo, gráficamente es cuadrática, si la velocidad es positiva, la parábola será positiva, mientras que si es negativa, la parábola será también negativa.
