@@ -128,7 +128,7 @@ Son las unidades que **no tienen dirección**, es decir son aquellas que se desc
 - Tiempo
 - Masa
 - Temperatura
-- Energia
+- Energía
 - Distancia
 - Rapidez
 ### Vectoriales
