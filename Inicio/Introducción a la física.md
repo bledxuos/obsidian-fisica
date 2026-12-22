@@ -116,7 +116,8 @@ $$
 $$
 
 Donde x sigue representando la cantidad de números que hay a representar.
-En conclusion: La notacion cientifica nos permite resumir la cantidad de numeros que tiene una unidad, por su sencillez, ya que es mas como manejar $10^7$ que 10.000.000.
+
+En conclusión: La notación cientifica nos permite resumir la cantidad de numeros que tiene una unidad, por su sencillez, ya que es mas como manejar $10^7$ que 10.000.000.
 
 ## Tipos de unidades
 En este caso existen dos tipos de unidades que nos permiten diferenciar las caracteristicas de ciertas unidades de medida:
