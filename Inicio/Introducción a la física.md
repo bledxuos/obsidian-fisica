@@ -212,22 +212,22 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 2. Cantidad fisica: Es la naturaleza fisica de una cantidad, por ejemplo los segundos, horas o dias cuando se miden, su dimension es el tiempo (t).
 3. En la fisica se usan 3 tipos de sistemas de coordenadas para poder ubicarse en un punto tridimensional, usando asi también, tres puntos que son llamadsos coordenadas. Estas mismas coordenadas pueden ser representadas por nombres o etiquetas que se usan para identificar un punto. 
    Los sistemas de coordenadas usados son:
-   4. [[Plano Cartesiano]]: Se identifica un punto cualquiera *P* en el espacio con las coordenadas *x, y, z* quedando asi: *P(x ,y, z)*.
-   5. Coordenadas Cilindricas: En este se identifica el punto (*P*) con las coordenadas *r, $\theta$* y *z* $\therefore$ *P(r, $\theta$, z)*.
-   6. Coordenadas Esfericas: El punto (*P*) se identifica por las coordenadas *r, $\theta$, $\phi$* $\therefore$ *P(r, $\theta$, $\phi$)*.
-7. Movimiento: Es un estado en el que los cuerpos están mientras cambian de posición o de lugar.
-8. Posición: Es la medida de un cuerpo con localización con respecto a una referencia, siendo esta un vector.
-9. Desplazamiento. Es la *diferencia* ($\Delta$) entre los vectores de posición final y inicial, siendo en otras palabras cuanto cambio la posición del objeto en dos instantes. 
-10. Velocidad: Es la distancia que avanzo un objeto en cierto tiempo.
+   - [[Plano Cartesiano]]: Se identifica un punto cualquiera *P* en el espacio con las coordenadas *x, y, z* quedando asi: *P(x ,y, z)*.
+   - Coordenadas Cilindricas: En este se identifica el punto (*P*) con las coordenadas *r, $\theta$* y *z* $\therefore$ *P(r, $\theta$, z)*.
+   - Coordenadas Esfericas: El punto (*P*) se identifica por las coordenadas *r, $\theta$, $\phi$* $\therefore$ *P(r, $\theta$, $\phi$)*.
+1. Movimiento: Es un estado en el que los cuerpos están mientras cambian de posición o de lugar.
+2. Posición: Es la medida de un cuerpo con localización con respecto a una referencia, siendo esta un vector.
+3. Desplazamiento. Es la *diferencia* ($\Delta$) entre los vectores de posición final y inicial, siendo en otras palabras cuanto cambio la posición del objeto en dos instantes. 
+4. Velocidad: Es la distancia que avanzo un objeto en cierto tiempo.
 	1. Velocidad media: Este es un vector que contempla solamente 2 puntos (inicio y final) de la medida. Se saca por medio de la siguiente formula:
 	   $V_m  = \frac{\Delta \vec r}{\Delta t}$
 	2. Velocidad instantanea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo maximo posible a $t_1$ 
-11. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como m/$s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
-12. Tipos de energias
+5. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como m/$s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
+6. Tipos de energias
 	1. Energía potencial: Se le asocia a la altura inicial del objeto.
 	2. Energía cinética: Es la energía del movimiento.
 	3. Energía mecánica: Es la suma la energía potencial + la energía cinética. Esta energía baja siempre y cuando haya fricción o energía de rozamiento.
-13. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
+7. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
 
 ---
 # Expresiones comunes
