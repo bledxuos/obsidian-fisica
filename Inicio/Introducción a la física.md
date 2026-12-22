@@ -10,17 +10,17 @@ La fisica se divide en 4 ramas principales:
 4. Mecanica cuantica: Tomada de la mano con la teoria cuantica de campos, estudia los sistemas de pequeña escala, como atomos o particulas elementales. Describiendo las interacciones entre las tres fuerzas de estas escalas: fuerza fuerte, debil y electromagnetica.
 
 Ademas la fisica posee diferentes ramas mas externas como:
-	acustica: Estudia la naturaleza del sonido: su propagacion, origen o altura por ejemplo.
-	Astrofisica: Estudia los astros, como: sus propiedades, origen o evolucion por medio de las leyes de la fisica.
-	Biofísica: Estudia las leyes fisicas que mueven los fenomenos biologicos y los estados fisicos de todos los seres vivos.
-	Electromagnetismo: Estudia los genomenos electricos y magneticos de la materia y sus campos de energia magnetica que existen en el espacio.
-	Física nuclear: Estudia el comportamiento y las propiedades de los nucleos atomico.
-	Mecanica de solidos: Estudia principalmente los movimientos de los cuerpos.
-	Mecanica de fluidos: Estudia las dinamicas de los fluidos: liquidos y gases.
-	Optica: Estudia la luz y los fenómenos y relacionados: su naturaleza, propagación, propiedades, etc.
-	Termodinámica: Estudia las relaciones entre el calor, trabajo, temperatura o propiedades, etc.
-	Cosmología: Estudia el origen del universo y las leyes que lo rigen.
-	Mecánica cuántica: Estudia las partículas fundamentales de la materia: átomos y partículas subatómicas.
+- acustica: Estudia la naturaleza del sonido: su propagacion, origen o altura por ejemplo.
+- Astrofisica: Estudia los astros, como: sus propiedades, origen o evolucion por medio de las leyes de la fisica.
+- Biofísica: Estudia las leyes fisicas que mueven los fenomenos biologicos y los estados fisicos de todos los seres vivos.
+- Electromagnetismo: Estudia los genomenos electricos y magneticos de la materia y sus campos de energia magnetica que existen en el espacio.
+- Física nuclear: Estudia el comportamiento y las propiedades de los nucleos atomico.
+- Mecanica de solidos: Estudia principalmente los movimientos de los cuerpos.
+- Mecanica de fluidos: Estudia las dinamicas de los fluidos: liquidos y gases.
+- Optica: Estudia la luz y los fenómenos y relacionados: su naturaleza, propagación, propiedades, etc.
+- Termodinámica: Estudia las relaciones entre el calor, trabajo, temperatura o propiedades, etc.
+- Cosmología: Estudia el origen del universo y las leyes que lo rigen.
+- Mecánica cuántica: Estudia las partículas fundamentales de la materia: átomos y partículas subatómicas.
 
 En conclusión: La rama de la fisica es el estudio de las mecanicas del mundo, de como se mueven, de sus interacciones entre otros y con nosotros.
 
