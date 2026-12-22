@@ -95,7 +95,7 @@ Lo mismo se hace cuando se *baja*, pero en ese caso se *multiplica* tal que así
 		 Si vamos a bajar lo que hacemos es multiplicar la unidad a bajar con la división del subprefijo con la unidad, tal que así:
 		 $u \cdot \frac{prefijo}{u}$
 	Regla de 3:
-	Al igual que con la subida se establece una relación con el fin de organizar los datos y hacer la conversion sencillamente:
+	Al igual que con la subida se establece una relación con el fin de organizar los datos y hacer la conversión sencillamente:
 
 | Unidad | Subprefijo (y) |
 | ------ | -------------- |
