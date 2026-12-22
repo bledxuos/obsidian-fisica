@@ -64,6 +64,7 @@ Donde:
 - $x_0$: Es la posición inicial.
 - v: Es la velocidad que tiene el cuerpo durante su movimiento.
 - t: Es el intervalo de tiempo por el cual se mueve el cuerpo. A veces este ==intervalo== también puede ser representado con delta ($\Delta$) Tal que así: 
+
 $$
 x= x_0 + v \cdot \Delta  t
 $$
