@@ -53,6 +53,7 @@ $$   v_{media}= \frac {0m}{4s} = 0 \frac{m}{s} $$
 Lo mismo se aplica para los diferentes casos: Si recorre 10m en los primeros 3s y después de 2s recorre otros 3s, se vería así:
 $$  v_{media}= \frac {12m}{6s} =  2\frac{m}{s} $$
 ## Posición
+
 Su unidad de medida en el S.I. es el metro (m) y se consigue por medio de la siguiente expresión:
 $$ x= x_0 + v\cdot t $$
 Donde:
