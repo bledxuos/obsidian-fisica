@@ -72,7 +72,9 @@ Si se va a usar la formula se tiene en cuenta el signo, siendo su signo igual a 
 La posición se representa también con la letra "r" en **función del tiempo** (t)
 $\therefore$ 
 $$
-\vec {r} (t)= (x(t), y(t)) $$
+\vec {r} (t)= (x(t), y(t))
+$$
+
 ---
 # M.R.U.V
 
