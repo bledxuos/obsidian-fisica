@@ -30,7 +30,7 @@ En conclusión: La rama de la fisica es el estudio de las mecanicas del mundo, d
 ## Unidades de medida
 Son aquellas unidades que nos permiten medir las cosas que nos rodean, la energía, la velocidad, la luz, el sonido, etc. 
 
-El Sistema Internacional de Unidades (SI) se creo con el fin de que todas las personas puedan medir las cosas con un mismo estándar de medida, evitando así las confusiones al momento de medir, ya que anteriormente se usaban medidas completamente desiguales que generaban fallos en las medidas, dando asi origen a un sistema de medidas estándar para evitar ese tipo de problemas.
+El Sistema Internacional de Unidades (SI) se creo con el fin de que todas las personas puedan medir las cosas con un mismo estándar de medida, evitando así las confusiones al momento de medir, ya que anteriormente se usaban medidas completamente desiguales que generaban fallos en las medidas, dando así origen a un sistema de medidas estándar para evitar ese tipo de problemas.
 Para lo cual se establecieron 7 medidas principales:
 - Longitud: Metros (m).
 - Temperatura: Kelvin (K°).
