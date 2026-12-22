@@ -158,7 +158,9 @@ Los vectores son rectas con una recta orientada o segmento de recta orientada, l
 Donde $\theta$ es la dirección del vector o ángulo que forma el eje horizontal y se le designa asi:
 
 $$
-dir (\vec{AB}) = \theta $$
+dir (\vec{AB}) = \theta
+$$
+
 $$  \vec{AB} = \vec{V} $$
 Donde AB es la magnitud del vector:
 $\therefore$ La pareja ($\vec{AB}$, $\theta$) o (V, $\theta$) se les llama representacion polar del vector:
