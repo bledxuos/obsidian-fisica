@@ -36,8 +36,9 @@ v = \frac {\Delta r} {\Delta t}
 $$
 
 Ósea, la formula mas importante de M.R.U se ve tal así:
+
 $$
- N= \frac {\Delta x}{\Delta y}  = \frac {x - x_0}{t-t_0}
+N= \frac {\Delta x}{\Delta y}  = \frac {x - x_0}{t-t_0}
 $$
 
 ## velocidad media
