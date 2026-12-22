@@ -10,6 +10,7 @@ Su formula es:
 $$
 v = v_o = cte
 $$
+
 Donde:
 - v: Es la velocidad.
 - $v_o$: Es la velocidad inicial.
