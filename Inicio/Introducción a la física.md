@@ -142,7 +142,7 @@ Las magnitudes vectoriales son representadas con una flecha encima de la magnitu
 La representación de dichos vectores tiene 2 partes:
 1. El modulo: Este es el valor absoluto del vectorial ($|\vec{v}|$), es prácticamente que tanta magnitud o longitud tiene dicho vector.
 2. Dirección: Es la orientación del vector, te indica cual es la dirección geoespacial que tiene dicho vector. 
-		De la dirección tendremos el modulo, ya que al momento de formarse el vector se formaran 2 submódulos:
+De la dirección tendremos el modulo, ya que al momento de formarse el vector se formaran 2 submódulos:
 		$\vec {A}$. Sigue la dirección del eje Y.
 		$\vec {B}$. Sigue la dirección del eje X.
 		Estos 2 módulos tienen un valor de 1, tal que los ejes formados del vector se multiplican con los submódulos respectivos al eje: $Y\vec{A}$ y $X\vec{B}$, al tener los productos de dichas multiplicaciones se suman y se les saca la raíz cuadrada a ambos ejes y asi tendrás el modulo:
