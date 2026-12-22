@@ -219,8 +219,7 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 5. Posición: Es la medida de un cuerpo con localización con respecto a una referencia, siendo esta un vector.
 6. Desplazamiento. Es la *diferencia* ($\Delta$) entre los vectores de posición final y inicial, siendo en otras palabras cuanto cambio la posición del objeto en dos instantes. 
 7. Velocidad: Es la distancia que avanzo un objeto en cierto tiempo.
-   8. Velocidad media: Este es un vector que contempla solamente 2 puntos (inicio y final) de la medida. Se saca por medio de la siguiente formula:
-	   $V_m  = \frac{\Delta \vec r}{\Delta t}$
+   8. Velocidad media: Este es un vector que contempla solamente 2 puntos (inicio y final) de la medida. Se saca por medio de la siguiente formula: $V_m  = \frac{\Delta \vec r}{\Delta t}$
 9. Velocidad instantanea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo maximo posible a $t_1$ 
 10. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como m/$s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
 11. Tipos de energias
