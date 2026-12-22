@@ -226,7 +226,7 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
    - Energía potencial: Se le asocia a la altura inicial del objeto.
    - Energía cinética: Es la energía del movimiento.
    - Energía mecánica: Es la suma la energía potencial + la energía cinética. Esta energía baja siempre y cuando haya fricción o energía de rozamiento.
-1. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
+10. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
 
 ---
 # Expresiones comunes
