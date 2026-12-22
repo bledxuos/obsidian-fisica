@@ -104,7 +104,9 @@ s = v * t
 $$
 
 ### Posición
-$$ x = x_0 + v_0t + \frac {1}{2}at^2 $$
+
+$$
+x = x_0 + v_0t + \frac {1}{2}at^2 $$
 Nos permite saber la posición de un objeto en función del tiempo, gráficamente es cuadrática, si la velocidad es positiva, la parábola será positiva, mientras que si es negativa, la parábola será también negativa.
 ### Velocidad
 $$ v_f = v_0 + at $$
