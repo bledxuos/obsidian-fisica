@@ -167,7 +167,7 @@ $$
 $$
 
 Donde AB es la magnitud del vector:
-$\therefore$ La pareja ($\vec{AB}$, $\theta$) o (V, $\theta$) se les llama representacion polar del vector:
+$\therefore$ La pareja ($\vec{AB}$, $\theta$) o (V, $\theta$) se les llama representación polar del vector:
 $$ \vec{AB} = (\vec{AB}, \theta) $$
 $$ \vec{V} = (\vec {V}, \theta) $$
 ## Operaciones con vectores
