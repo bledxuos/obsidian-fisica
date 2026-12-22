@@ -221,13 +221,13 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 7. Velocidad: Es la distancia que avanzo un objeto en cierto tiempo.
    8. Velocidad media: Este es un vector que contempla solamente 2 puntos (inicio y final) de la medida. Se saca por medio de la siguiente formula:
 	   $V_m  = \frac{\Delta \vec r}{\Delta t}$
-	   9. Velocidad instantanea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo maximo posible a $t_1$ 
-9. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como m/$s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
-10. Tipos de energias
+9. Velocidad instantanea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo maximo posible a $t_1$ 
+10. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como m/$s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
+11. Tipos de energias
 	1. Energía potencial: Se le asocia a la altura inicial del objeto.
 	2. Energía cinética: Es la energía del movimiento.
 	3. Energía mecánica: Es la suma la energía potencial + la energía cinética. Esta energía baja siempre y cuando haya fricción o energía de rozamiento.
-11. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
+12. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
 
 ---
 # Expresiones comunes
