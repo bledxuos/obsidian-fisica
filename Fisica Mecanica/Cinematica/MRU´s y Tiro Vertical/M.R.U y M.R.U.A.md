@@ -92,7 +92,7 @@ A diferencia del M.R.U, el Movimiento Rectilíneo Uniformemente Variado tiene di
 ## formulas
 Todas estas ecuaciones son horarias ya que están en función del tiempo, por eso se les denomina horarias.
 ### Aceleración 
-Su unidad en el S.I. es el metro por segundo al cuadrado (m/$s^2$). 
+Su unidad en el S.I. es el metro por segundo al cuadrado ($m/s^2$). 
 Su formula para obtener la aceleración es:
 
 $$ 
