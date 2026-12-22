@@ -1,5 +1,6 @@
 ¿Que es la física?
 Tambien conocida como [[Filosofia natural]] es la ciencia que [[estudia los componentes de la materia]], desde lo mas pequeño (cuantico) hasta lo mas grande (universo). 
+
 En otras palabras **estudian las mecanicas del mundo**, desde el movimiento hasta sus interacciones fisicas, estudiando la energia, la materia, el tiempo, las leyes fundamentales, etc.
 La fisica se divide en 4 ramas principales: 
 1. Mecanica clasica: Esta se encarga de estudiar los movimientos que se pueden ver de los cuerpos exteriores que tienen velocidades inferiores a la de la luz
