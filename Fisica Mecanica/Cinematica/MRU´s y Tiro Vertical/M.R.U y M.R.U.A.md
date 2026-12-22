@@ -128,7 +128,7 @@ $$
 
 Nos dice la velocidad final según el tiempo dado, su grafica es lineal, donde m/s es la variable dependiente y el tiempo (t) será la independiente. 
 
-Dentro de su grafico, al sacar $\Delta m/s$ y $\Deltat$  sale la tangente del grafico que da la variación de velocidad sobre la variación del tiempo, siendo así su pendiente.
+Dentro de su grafico, al sacar $\Delta m/s$ y $\Delta t$ sale la tangente del grafico que da la variación de velocidad sobre la variación del tiempo, siendo así su pendiente.
 
 Agregando que la ecuación de velocidad y aceleración son las mismas pero con despejes diferentes: Si despejas a de la ecuación de velocidad, tendrás la ecuación de la aceleración, lo mismo se aplica si despejas la velocidad final de la ecuación de aceleración.
 
