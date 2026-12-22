@@ -71,9 +71,10 @@ El sistema internacional usa unos prefijos que nos sirven para lograr abreviar l
 | Atto    | a       | $10^{-18}$               |
 | Zepto   | z       | $10^{-21}$               |
 | Yocto   | y       | $10^{-24}$               |
+
 Como se puede observar, desde la unidad, subiendo 3 Prefijos o bajando, la coma se mueve a una unidad a la derecha o a la izquierda una sola unidad, es decir: si sube, la coma se mueve a la derecha una unidad o se agrega un cero por delante de la coma, mientras que si baja, la coma se corre a la izquierda una unidad o aumenta la cantidad de números que estén por detrás de la comilla.
 Ahora, si vamos a *subir* de prefijo, lo que hacemos es *dividir* con factores de conversión o regla de 3:
-	Factores de conversión:
+Factores de conversión:
 		Según la tabla anterior, lo que hacemos entonces es poner la unidad a subir como divisor, su prefijo lo ponemos como el dividendo y la unidad a subir la multiplicamos con la división, tal que así:
 		$u \cdot \frac{prefijo}{u}$
 Esto se hace con el fin de dejar el resultado en el prefijo deseado.
