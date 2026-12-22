@@ -106,10 +106,17 @@ $$
 ### Posición
 
 $$
-x = x_0 + v_0t + \frac {1}{2}at^2 $$
+x = x_0 + v_0t + \frac {1}{2}at^2
+$$
+
 Nos permite saber la posición de un objeto en función del tiempo, gráficamente es cuadrática, si la velocidad es positiva, la parábola será positiva, mientras que si es negativa, la parábola será también negativa.
+
 ### Velocidad
-$$ v_f = v_0 + at $$
+
+$$
+v_f = v_0 + at
+$$
+
 Nos dice la velocidad final según el tiempo dado, su grafica es lineal, donde m/s es la variable dependiente y el tiempo (t) será la independiente. 
 Dentro de su grafico, al sacar $\Delta$m/s y $\Delta$t sale la tangente del grafico que da la variación de velocidad sobre la variación del tiempo, siendo así su pendiente.
 Agregando que la ecuación de velocidad y aceleración son las mismas pero con despejes diferentes: Si despejas a de la ecuación de velocidad, tendrás la ecuación de la aceleración, lo mismo se aplica si despejas la velocidad final de la ecuación de aceleración.
