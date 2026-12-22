@@ -94,6 +94,7 @@ Su magnitud de segundos esta elevada al cuadrado ya que por *cada segundo* que p
 $$
 [a]=  \frac {\frac {m}{seg}} {seg} = \frac {m}{seg^2}
 $$
+
 Si el valor durante el movimiento es 0, es por qué la velocidad siempre es constante.
 En aquellos casos en donde la posición inicial es cero ($x_o$ = 0), la distancia recorrida y la posición serán iguales y su valor será: $$ s = v * t $$
 ### Posición
