@@ -187,7 +187,9 @@ Para sumarlos se vería asi:
 ![[Pasted image 20260808221827.png]]
 
 Como tal los vectores $\vec {A}$ y $\vec {B}$ tienen diferentes magnitudes y direcciones. Al momento de sumarlos lo que se hace es unir la cabeza del vector $\vec {A}$ con la del vector $\vec {B}$ y en el origen de los vectores $\vec {A }$ y $\vec {B}$ se crea el vector $\vec {C}$ cuya cabeza termina en el origen del vector $\vec {B}$ siendo $\vec {C}$ la suma de los vectores $\vec {A}$ y $\vec {B}$, graficamente se veria asi como en la imagen de referencia, de forma escrita se veria asi:
-$$ \vec {C} = \vec {A} + \vec {B}$$
+
+$$\vec {C} = \vec {A} + \vec {B}
+$$
 Para poder hacer la suma de los vectores es necesario del [[teorema del coseno]] y [[teorema del seno]]:
 Esos son los dichosos vectores libres, son libres por que los puedes *mover a donde tu quieras*.
 Hay otra forma de sumar los vectores y es haciendo paralelogramos con punto de origen en la parte final del vector (final de la flecha), haciendo que con el final de dicho vector se forme un vector diagonal central con punto de origen el punto en común de ambos vectores iniciales y como punto final, el punto donde se encuentran los vectores paralelogramos que es la suma de ambos vectores:
