@@ -150,7 +150,9 @@ Para graficarla estableceremos al tiempo como variable independiente (eje x), mi
 Con la siguiente formula podremos graficar correctamente los datos:
 
 $$
-v = 2 \frac {m}{s^2}t $$
+v = 2 \frac {m}{s^2}t
+$$
+
 Sabiendo que es una formula en función del tiempo, lo que haremos entonces es ir asignando valores a t (tiempo) y operar como corresponde:
 
 | t   | 0   | 1   | 2   |
