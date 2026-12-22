@@ -223,10 +223,10 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
    - Velocidad instantanea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo maximo posible a $t_1$ 
 8. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como m/$s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
 9. Tipos de energias
-   10. Energía potencial: Se le asocia a la altura inicial del objeto.
-   11. Energía cinética: Es la energía del movimiento.
-   12. Energía mecánica: Es la suma la energía potencial + la energía cinética. Esta energía baja siempre y cuando haya fricción o energía de rozamiento.
-13. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
+   - Energía potencial: Se le asocia a la altura inicial del objeto.
+   - Energía cinética: Es la energía del movimiento.
+   - Energía mecánica: Es la suma la energía potencial + la energía cinética. Esta energía baja siempre y cuando haya fricción o energía de rozamiento.
+1. Fuerza normal: Es el tipo de fuerza que se ejerce hacia arriba o la que hace una superficie para sostenerse, este tipo de fuerza suele tener un ángulo de 90°   
 
 ---
 # Expresiones comunes
