@@ -143,7 +143,9 @@ $$
 $$
 
 ## Graficas
+
 ### De velocidad
+
 Para graficarla estableceremos al tiempo como variable independiente (eje x), mientras que los metros sobre segundo (m/s) serán la variable dependiente (eje y).
 Con la siguiente formula podremos graficar correctamente los datos:
 $$ v = 2 \frac {m}{s^2}t $$
