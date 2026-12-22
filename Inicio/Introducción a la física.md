@@ -112,7 +112,9 @@ Donde x representa la cantidad de numeros que hay, 4, 5, 6...
 Si es inferior a la unidad se agrega un - a la potencia:
 
 $$ 
-10^{-x} $$
+10^{-x}
+$$
+
 Donde x sigue representando la cantidad de numeros que hay a representar.
 En conclusion: La notacion cientifica nos permite resumir la cantidad de numeros que tiene una unidad, por su sencillez, ya que es mas como manejar $10^7$ que 10.000.000.
 ## Tipos de unidades
