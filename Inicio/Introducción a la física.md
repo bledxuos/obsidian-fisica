@@ -146,8 +146,8 @@ La representación de dichos vectores tiene 2 partes:
    - $\vec {A}$. Sigue la dirección del eje Y.
    - $\vec {B}$. Sigue la dirección del eje X.
    Estos 2 módulos tienen un valor de 1, tal que los ejes formados del vector se multiplican con los submódulos respectivos al eje: $Y\vec{A}$ y $X\vec{B}$, al tener los productos de dichas multiplicaciones se suman y se les saca la raíz cuadrada a ambos ejes y así tendrás el modulo:
-		 ![[Vector|230]]
-		 Los vectores *siempre empiezan* desde el punto donde no esta la flecha hasta el punto final de la flecha.
+    ![[Vector|230]]
+    Los vectores *siempre empiezan* desde el punto donde no esta la flecha hasta el punto final de la flecha.
 
 ---
 
