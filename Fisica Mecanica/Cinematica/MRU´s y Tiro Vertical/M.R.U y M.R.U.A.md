@@ -84,7 +84,11 @@ Todas estas ecuaciones son horarias ya que están en función del tiempo, por es
 ### Aceleración 
 Su unidad en el S.I. es el metro por segundo al cuadrado (m/$s^2$). 
 Su formula para obtener la aceleración es:
-$$  a = \frac{\Delta v} {\Delta t} = \frac {v_f - v_0} {t_f - t_0} $$
+
+$$ 
+a = \frac{\Delta v} {\Delta t} = \frac {v_f - v_0} {t_f - t_0}
+$$
+
 Su magnitud de segundos esta elevada al cuadrado ya que por *cada segundo* que pase, la velocidad *aumentara según la velocidad* dada, es decir, la *aceleración es constante*, mientras que la velocidad es la que va cambiando.
 $$ [a]=  \frac {\frac {m}{seg}} {seg} = \frac {m}{seg^2} $$
 Si el valor durante el movimiento es 0, es por qué la velocidad siempre es constante.
