@@ -78,10 +78,12 @@ Factores de conversión:
 Según la tabla anterior, lo que hacemos entonces es poner la unidad a subir como divisor, su prefijo lo ponemos como el dividendo y la unidad a subir la multiplicamos con la división, tal que así:
 
 $$
-u \cdot \frac{prefijo}{u}$
+u \cdot \frac{prefijo}{u}
+$$
+
 Esto se hace con el fin de dejar el resultado en el prefijo deseado.
-	Usando regla de 3:
-		 Se establece una regla de 3 sencilla y se tiene en cuenta si sus datos son proporcionales o inversos.
+Usando regla de 3:
+Se establece una regla de 3 sencilla y se tiene en cuenta si sus datos son proporcionales o inversos.
 
 | Unidad | Prefijo (T) |
 | ------ | ----------- |
