@@ -8,6 +8,7 @@ La fisica se divide en 4 ramas principales:
 3. Teoria cuantica de campos: 
    Es la rama física que trata de representar los campos magneticos electronicos desde una perspectiva matematica.
 4. Mecanica cuantica: Tomada de la mano con la teoria cuantica de campos, estudia los sistemas de pequeña escala, como atomos o particulas elementales. Describiendo las interacciones entre las tres fuerzas de estas escalas: fuerza fuerte, debil y electromagnetica.
+
 Ademas la fisica posee diferentes ramas mas externas como:
 	acustica: Estudia la naturaleza del sonido: su propagacion, origen o altura por ejemplo.
 	Astrofisica: Estudia los astros, como: sus propiedades, origen o evolucion por medio de las leyes de la fisica.
