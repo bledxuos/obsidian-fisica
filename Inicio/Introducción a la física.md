@@ -198,11 +198,12 @@ Esos son los dichosos vectores libres, son libres por que los puedes *mover a do
 
 Hay otra forma de sumar los vectores y es haciendo paralelogramos con punto de origen en la parte final del vector (final de la flecha), haciendo que con el final de dicho vector se forme un vector diagonal central con punto de origen el punto en común de ambos vectores iniciales y como punto final, el punto donde se encuentran los vectores paralelogramos que es la suma de ambos vectores:
 ![[SVL]]
+
 Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vectores cuando hay números:
-	1. Si el numero es # = 0: El vector es nulo o su punto de origen y punto extremo son el mismo punto de origen.
-	2. Si el numero es # > 0: La longitud del vector se vera duplicada en base al numero, es decir, si se tiene 2$\vec {a}$, su longitud será 2 veces mas grande.
-	3. Si el numero es # < 0: La orientación del vector se vera invertida o estará en dirección contraria, por ejemplo: -2$\vec {a}$.
-	4. Si se tiene una fracción: Es como el segundo y tercer punto, solo que la longitud se ve afectada por la fracción y en caso de ser negativa, se aplica el tercer punto. Por ejemplo: $\frac {1}{2} \cdot \vec {a}$.
+1. Si el numero es # = 0: El vector es nulo o su punto de origen y punto extremo son el mismo punto de origen.
+2. Si el numero es # > 0: La longitud del vector se vera duplicada en base al numero, es decir, si se tiene 2$\vec {a}$, su longitud será 2 veces mas grande.
+3. Si el numero es # < 0: La orientación del vector se vera invertida o estará en dirección contraria, por ejemplo: -2$\vec {a}$.
+	1. Si se tiene una fracción: Es como el segundo y tercer punto, solo que la longitud se ve afectada por la fracción y en caso de ser negativa, se aplica el tercer punto. Por ejemplo: $\frac {1}{2} \cdot \vec {a}$.
 	![[MVL]]
 
 ---
