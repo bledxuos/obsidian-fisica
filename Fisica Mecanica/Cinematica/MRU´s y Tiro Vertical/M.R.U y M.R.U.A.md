@@ -19,7 +19,9 @@ Si se va a usar la formula se tiene en cuenta el signo, siendo su signo igual a 
 Además si la vas a calcular divide la posición con el tiempo, tal que así: 
 $$ 
 \Delta r = x_f - x_i 
-$$ y la diferencia entre la variable tiempo:
+$$ 
+
+Y la diferencia entre la variable tiempo:
 $$
 \Delta t = t_f - t_i 
 $$
