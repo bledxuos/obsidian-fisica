@@ -28,10 +28,11 @@ Y la diferencia entre la variable tiempo:
 $$
 \Delta t = t_f - t_i
 $$
+
 Ahora sus resultados divídelos:
+
 $$ 
-v = \Delta r / \Delta t
-$$
+v = \Delta r / \Delta $$
 Ósea, la formula mas importante de M.R.U se ve tal así:
 $$
  N= \frac {\Delta x}{\Delta y}  = \frac {x - x_0}{t-t_0}
