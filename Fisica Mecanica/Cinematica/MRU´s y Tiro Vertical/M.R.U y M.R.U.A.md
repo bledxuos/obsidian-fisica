@@ -43,7 +43,9 @@ $$
 
 ## velocidad media
 Dentro de M.R.U también esta la velocidad media, que se saca con la distancia total recorrida sobre el tiempo empleado:
-$$ v_{media}= \frac {\text{Distancia total recorrida}}{\text {Tiempo total empleado}}$$
+
+$$
+v_{media}= \frac {\text{Distancia total recorrida}}{\text {Tiempo total empleado}}$$
 Si por ejemplo la persona recorrió 3 m en los primeros 2 segundos y otros 2 segundos después recorrió otros -3 m, la distancia total es de 0, porque así como avanzo, se devolvió de nuevo, ósea volvió al mismo punto inicial. Mientras que el tiempo total es de 4 segundos, ya que hay 2 intervalos, los primeros 2 segundos (0s a 2s) y los últimos otros 2 segundos (2s a 4s). Entonces su distancia total es:
 $$   v_{media}= \frac {0m}{4s} = 0 \frac{m}{s} $$
 Lo mismo se aplica para los diferentes casos: Si recorre 10m en los primeros 3s y después de 2s recorre otros 3s, se vería así:
