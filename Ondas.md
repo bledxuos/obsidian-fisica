@@ -2,6 +2,7 @@ Las ondas son el movimiento de las partículas con ciertos movimientos oscilator
 Gráficamente las podemos ver así:
 
 ![[Pasted image 20261014184851.png]]
+
 Este grafico representa el **perfil de una onda**, el cual muestra la posición con respecto al tiempo de la posición de las partículas con un movimiento oscilatorio, ósea, te va a mostrar por donde irán las partículas en función del tiempo, en las graficas suele verse con las siguientes variables: ==Posición (eje Y) y Tiempo (Eje X), aunque en el eje X también se puede medir la distancia, en si, el eje x puede tener dos valores==.
 
 ---
