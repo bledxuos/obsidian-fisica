@@ -214,7 +214,7 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 3. En la fisica se usan 3 tipos de sistemas de coordenadas para poder ubicarse en un punto tridimensional, usando asi también, tres puntos que son llamadsos coordenadas. Estas mismas coordenadas pueden ser representadas por nombres o etiquetas que se usan para identificar un punto. 
    Los sistemas de coordenadas usados son:
    - [[Plano Cartesiano]]: Se identifica un punto cualquiera *P* en el espacio con las coordenadas *x, y, z* quedando así: *P(x ,y, z)*.
-   - Coordenadas Cilíndricas: En este se identifica el punto (*P*) con las coordenadas $r, \theta y *z* \therefore$ *P(r, $\theta$, z)*.
+   - Coordenadas Cilíndricas: En este se identifica el punto (*P*) con las coordenadas $r, \theta y z \therefore$ *P(r, $\theta$, z)*.
    - Coordenadas Esféricas: El punto (*P*) se identifica por las coordenadas *r, $\theta$, $\phi$* $\therefore$ *P(r, $\theta$, $\phi$)*.
 4. Movimiento: Es un estado en el que los cuerpos están mientras cambian de posición o de lugar.
 5. Posición: Es la medida de un cuerpo con localización con respecto a una referencia, siendo esta un vector.
