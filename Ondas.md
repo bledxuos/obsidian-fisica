@@ -32,6 +32,7 @@ Este grafico representa el **perfil de una onda**, el cual muestra la posición 
 ## Ejemplos
 ### Periodo
 Supón que tenes un péndulo del cual toma 4 segundos de ir desde el punto A al B, como se ve en la imagen:
+
 ![[Pasted image 20261014175203.png|232]]
 ¿Cuál es el periodo del péndulo?
 #### Solución
