@@ -81,4 +81,4 @@ $$
   - Longitudinal: Las partículas se mueven en la misma dirección de la onda, produciendo así, vibraciones en el mismo sentido de la onda.
   - Transversal: En este tipo de ondas las partículas vibran de manera perpendicular a la dirección de la onda.
 - Electromagnéticas: Este tipo de ondas *no requieren de un medio* para poder propagarse, teniendo una velocidad igual a la de la luz. Además estas ondas resultan de la combinación de campos electrónicos y magnéticos.
-	 Como no requieren de un medio, se pueden propagar por el vacío.
+  Como no requieren de un medio, se pueden propagar por el vacío.
