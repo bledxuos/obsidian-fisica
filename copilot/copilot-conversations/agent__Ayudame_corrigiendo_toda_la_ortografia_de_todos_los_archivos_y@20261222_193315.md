@@ -14,5 +14,5 @@ lastReplyAt: 1797986071397
 [Timestamp: 2026/12/22 19:33:15]
 
 **ai**: 
-<!-- copilot-message {"tools":["glob (search)","read (read): README.md","read (read): Termodinamica.md","read (read): Ondas.md","read (read): Obsidian Fisica/README.md","read (read): Inicio/Plano Cartesiano.md","read (read): Inicio/Introducción a la física.md","read (read): Fisica Mecanica/Cinematica/MRU´s y Tiro Vertical/M.R.U y M.R.U.A.md","edit (edit): README.md","edit (edit): Obsidian Fisica/README.md"]} -->
+<!-- copilot-message {"tools":["glob (search)","read (read): README.md","read (read): Termodinamica.md","read (read): Ondas.md","read (read): Obsidian Fisica/README.md","read (read): Inicio/Plano Cartesiano.md","read (read): Inicio/Introducción a la física.md","read (read): Fisica Mecanica/Cinematica/MRU´s y Tiro Vertical/M.R.U y M.R.U.A.md","edit (edit): README.md","edit (edit): Obsidian Fisica/README.md","edit (edit): Termodinamica.md","edit (edit): Inicio/Plano Cartesiano.md"]} -->
 [Timestamp: 2026/12/22 19:33:15]
