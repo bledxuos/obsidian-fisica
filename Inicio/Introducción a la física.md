@@ -222,8 +222,8 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 4. Velocidad: Es la distancia que avanzo un objeto en cierto tiempo.
    - Velocidad media: Este es un vector que contempla solamente 2 puntos (inicio y final) de la medida. Se saca por medio de la siguiente formula: $V_m  = \frac{\Delta \vec r}{\Delta t}$
    - Velocidad instantanea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo maximo posible a $t_1$ 
-8. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como m/$s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
-9. Tipos de energias
+1. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como $m/s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
+2. Tipos de energias
    - Energía potencial: Se le asocia a la altura inicial del objeto.
    - Energía cinética: Es la energía del movimiento.
    - Energía mecánica: Es la suma la energía potencial + la energía cinética. Esta energía baja siempre y cuando haya fricción o energía de rozamiento.
