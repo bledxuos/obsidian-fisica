@@ -174,5 +174,5 @@ Es cuando un cuerpo se deja caer y la fuerza gravitacional del planeta lo atrae 
 
 Si nosotros por ejemplo disparamos hacia arriba, la bala subirá mientras su velocidad va descendiendo hasta llegar a un punto donde esta será 0 (punto máximo) y luego la bala empezara a descender hasta al suelo o la cabeza de algún desgraciado que este en su camino.
 
-La aceleración gravitacional es la fuerza con la que se atraen al centro de un planeta que los cuerpos experimentan, literalmente el planeta nos jala hacia su centro, siendo esa la razón de porque no salimos volando del todo.
+La aceleración gravitacional es la fuerza con la que se atraen al centro de un planeta que los cuerpos experimentan, literalmente el planeta nos jala hacia su centro, siendo esa la razón de porque no salimos volando del todo. Dicha aceleración la 
 
