@@ -1,10 +1,10 @@
-Calor: Es *el movimiento de particulas* o movimiento de energia.
-Temperatura: Es ==*la medida de velocidad*== o energia cinetica de ==*un grupo de particulas*,== no se mide una por qué esta complejo de sacar, lo que se hace es *promediar*, ya que por la cantidad de particulas que hay y sus diferentes temperaturas, es mas complejo de medir una.
+Calor: Es *el movimiento de partículas* o movimiento de energía.
+Temperatura: Es ==*la medida de velocidad*== o energía cinética de ==*un grupo de partículas*==; no se mide una porque es complejo de sacar, lo que se hace es *promediar*, ya que por la cantidad de partículas que hay y sus diferentes temperaturas, es más complejo medir una.
 
-Calor Específico: Es **la cantidad de electrones que necesita para aumentar su temperatura**, en comparativa: Madera y Hierro, el hierro se calienta mas. 
-Es decir, entre mas energia requiera, su calor especifico aumenta (quiere mas electrones).
+Calor Específico: Es **la cantidad de electrones que necesita para aumentar su temperatura**, en comparativa: madera y hierro, el hierro se calienta más.
+Es decir, entre más energía requiera, su calor específico aumenta (quiere más electrones).
 
 ---
-Clase 1 del pre icfes hagamos historia
-![[Pasted image 20261013193421.png|518]]
+Clase 1 del pre-ICFES Hagamos Historia
+<img src="Adjuntos/Pasted%20image%2020261013193421.png" width="518" alt="Clase 1 pre-ICFES">
 Es la A

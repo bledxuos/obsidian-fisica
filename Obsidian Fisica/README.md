@@ -1,2 +1,2 @@
-# Obsidian Fisica
+# Obsidian Física
 
