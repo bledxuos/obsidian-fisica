@@ -39,7 +39,8 @@ Supón que tenes un péndulo del cual toma 4 segundos de ir desde el punto A al 
 Como sabemos, la formula para sacar el periodo es: 
 
 $$
-T = \frac {t}{n°osc} $$ Para lo cual tenemos que buscar el tiempo que se demora en hacer un ciclo:
+T = \frac {t}{n°osc}
+$$ Para lo cual tenemos que buscar el tiempo que se demora en hacer un ciclo:
 "4s para ir de A a B" ahí esta haciendo *medio ciclo*, ya que para que sea un ciclo completo debe ir desde A hasta A dentro de este ejemplo (en graficas es hasta un nodo similar al inicial). Entonces:
 4s $\cdot$ 2 = 8s = t
 Y como sabemos que de A hasta A hace un ciclo completo, entonces N° osc = 1
