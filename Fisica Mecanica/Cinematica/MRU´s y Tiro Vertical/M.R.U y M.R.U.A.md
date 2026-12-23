@@ -176,9 +176,9 @@ Si nosotros por ejemplo disparamos hacia arriba, la bala subirá mientras su vel
 
 La aceleración gravitacional es la fuerza con la que se atraen al centro de un planeta que los cuerpos experimentan, literalmente el planeta nos jala hacia su centro, siendo esa la razón de porque no salimos volando del todo. Dicha aceleración se representa con la letra "g", que suele variar de valor según el planeta:
 
-| Planeta | Valor de g $(m/^2)$ |
-| ------- | ------------------- |
-| Luna    | 1,60                |
-|         |                     |
+| Planeta   | Valor de g $(m/^2)$ |
+| --------- | ------------------- |
+| Luna      | 1,60                |
+| Merccurio |                     |
 
 
