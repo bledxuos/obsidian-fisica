@@ -208,6 +208,7 @@ $$
 $$
 v_f^2= v_i^2 + 2gy
 $$
+
 $y$ es la posición final.
 $t$ es el tiempo.
 $g$ es la aceleración gravitacional.
