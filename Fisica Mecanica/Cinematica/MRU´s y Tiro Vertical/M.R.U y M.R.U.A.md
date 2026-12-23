@@ -190,3 +190,7 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 
 # Formulas
 # POsición
+
+$$
+
+$$
