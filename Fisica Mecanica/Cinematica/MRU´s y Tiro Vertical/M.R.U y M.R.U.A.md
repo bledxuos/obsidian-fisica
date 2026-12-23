@@ -188,11 +188,11 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 | Neptuno  | 11,0                |
 | Jupiter  | 22,90               |
 
-# Formulas
-# POsición
+## Formulas
+### POsición
 
 $$
 y_f = y_i + v_it+ \frac {1}{2}gt^2
 $$
 
-###
+### tiempo
