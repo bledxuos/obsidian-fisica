@@ -17,7 +17,7 @@ Este grafico representa el **perfil de una onda**, el cual muestra la posición 
 - Periodo: Es el *tiempo que dura un ciclo*. Este suele medirse con segundos (s).  Su formula es: $T = \frac {t}{osc}$  
 - Frecuencia: Es la *cantidad de ciclos* que se producen *en un* determinado *tiempo*. Su unidad de medida es en Hz, que es la cantidad de oscilaciones/segundo: $Fr =[\frac {osc}{T}] = [Hz]$
 	  Además la frecuencia es el reciproco del periodo, siendo: $fr = \frac {1}{T}$ O viceversa: $T=\frac{1}{Fr}$
-	  Ademas de que Hz es la cantidad de oscilaciones que hace la onda por segundo.
+	  Además de que Hz es la cantidad de oscilaciones que hace la onda por segundo.
 - Rapidez de propagación: Esta es la rapidez con la que se prepaga la onda, como el sonido que a temperatura normal se suele propagar a 340 m/s, la fórmula es: $v = [\frac {d}{t}]$ 
 	- Como se menciona, la rapidez de la onda depende completamente de las propiedades  del medio.
 	- Y si la vas a relacionar con la frecuencia y su periodo es: $v = \lambda \cdot Fr$ con esta misma formula puedes sacar la longitud si tienes los valores de $Fr$ y $v$. Y  también se puede calcular con el periodo: $v = \frac {\lambda} {T}$
