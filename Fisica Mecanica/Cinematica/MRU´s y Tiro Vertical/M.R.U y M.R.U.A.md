@@ -184,6 +184,7 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 | Urano    | 7,80                |
 | Venus    | 8,90                |
 | Saturno  | 9,10                |
+| Tierra   | 9,81                |
 |          |                     |
 
 
