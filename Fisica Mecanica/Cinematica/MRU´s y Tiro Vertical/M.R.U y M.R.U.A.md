@@ -180,6 +180,7 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 | -------- | ------------------- |
 | Luna     | 1,60                |
 | Mercurio | 2,80                |
+| Marte    | 3,70                |
 |          |                     |
 
 
