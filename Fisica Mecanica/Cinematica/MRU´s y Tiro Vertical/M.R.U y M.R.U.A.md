@@ -187,5 +187,3 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 | Tierra   | 9,81                |
 | Neptuno  | 11,0                |
 | Jupiter  | 22,90               |
-
-
