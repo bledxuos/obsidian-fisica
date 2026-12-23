@@ -214,4 +214,3 @@ $y$ es la posición final.
 $t$ es el tiempo.
 $g$ es la aceleración gravitacional.
 $v$ es la velocidad.
-
