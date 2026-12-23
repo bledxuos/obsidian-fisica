@@ -198,5 +198,5 @@ $$
 ### Velocidad
 
 $$
-v_f = v_i + 
+v_f = v_i + gt
 $$
