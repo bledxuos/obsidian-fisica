@@ -78,7 +78,7 @@ $$
 # Tipos de ondas
 - Mecánicas: Este tipo de ondas ==requieren de un medio por el cual se puedan propagar==, como: Gaseoso, Solido o Liquido. Perturbando las partículas del medio por el cual estas se están desplazando, además de incluir energía dentro de su propagación. Al depender directamente de los medios por el cual se propague, *no puede propagarse por el vacío*.
   Actualmente hay 2 tipos de ondas: 
-  Longitudinal: Las partículas se mueven en la misma dirección de la onda, produciendo así, vibraciones en el mismo sentido de la onda.
-- Transversal: En este tipo de ondas las partículas vibran de manera perpendicular a la dirección de la onda.
+  - Longitudinal: Las partículas se mueven en la misma dirección de la onda, produciendo así, vibraciones en el mismo sentido de la onda.
+  - Transversal: En este tipo de ondas las partículas vibran de manera perpendicular a la dirección de la onda.
 - Electromagnéticas: Este tipo de ondas *no requieren de un medio* para poder propagarse, teniendo una velocidad igual a la de la luz. Además estas ondas resultan de la combinación de campos electrónicos y magnéticos.
 	 Como no requieren de un medio, se pueden propagar por el vacío.
