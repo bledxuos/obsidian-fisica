@@ -48,8 +48,13 @@ Entonces:
 4s $\cdot$ 2 = 8s = t
 
 Y como sabemos que de A hasta A hace un ciclo completo, entonces N° osc = 1
+
 Sabiendo esos dos datos ya podemos saber el periodo, que es 8s:
-$$ T = \frac {t}{n°osc} = \frac {8s}{1} = 8s$$
+
+$$
+T = \frac {t}{n°osc} = \frac {8s}{1} = 8s
+$$
+
 
 ### Frecuencia
 Se tiene una onda con una *velocidad de 340 m/s* en el aire a temperatura normal junto con una longitud de onda de 2 m, ¿Cuál es la cantidad de oscilaciones que hace la onda por segundo?
