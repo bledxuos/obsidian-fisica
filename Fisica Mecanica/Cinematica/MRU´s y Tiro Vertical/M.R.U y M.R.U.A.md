@@ -170,5 +170,5 @@ Sabiendo que es una fórmula en función del tiempo, lo que haremos entonces es 
 
 ---
 # Caída libre
-Es cuando un cuerpo se deja caer y la fuerza gravitacional del planeta lo atrae a su centro teniendo un desplazamiento vertical 
+Es cuando un cuerpo se deja caer y la fuerza gravitacional del planeta lo atrae a su centro teniendo un desplazamiento vertical con una aceleración constante que varía según el planeta (en la tierra es de 9.81 $m/s^2$)
 
