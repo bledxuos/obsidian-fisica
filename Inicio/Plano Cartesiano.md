@@ -11,6 +11,8 @@ $$
 En caso de ser espacial se veria asi: $$  r^2= d^2 + z^2$$
 
 $$
-r= \sqrt{x_1^2 +  y_1^2 + z_1^2}$$
+r= \sqrt{x_1^2 +  y_1^2 + z_1^2}
+$$
+
 Inclusive es el mas usado en la escuela o nivel de examen de admisión a la universidad.
 
