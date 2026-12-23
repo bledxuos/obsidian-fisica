@@ -70,7 +70,9 @@ En una fiesta se tiene un parlante que emite ondas con una longitud de 10 m y un
 #### Solución
 Nos pide la rapidez de propagación, la cual la podemos sacar por medio de los dos datos que nos da, gracias a la siguiente formula: $v= \frac{\lambda}{s}$
 Como tenemos la longitud de la onda ($\lambda$) y su periodo (t), podemos calcularla de una:
-$$ v= \frac{\lambda}{s} = \frac {10m} {15s} =  0.6 \frac {m}{s} $$
+
+$$
+v= \frac{\lambda}{s} = \frac {10m} {15s} =  0.6 \frac {m}{s} $$
 
 # Tipos de ondas
 - Mecánicas: Este tipo de ondas ==requieren de un medio por el cual se puedan propagar==, como: Gaseoso, Solido o Liquido. Perturbando las partículas del medio por el cual estas se están desplazando, además de incluir energía dentro de su propagación. Al depender directamente de los medios por el cual se propague, *no puede propagarse por el vacío*.
