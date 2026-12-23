@@ -194,3 +194,5 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 $$
 y_f = y_i + v_it+ \frac {1}{2}gt^2
 $$
+
+###
