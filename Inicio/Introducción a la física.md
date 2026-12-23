@@ -231,10 +231,10 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 
 ---
 # Expresiones comunes
-- $v_o$ ^ $v_0$ ^ $V_i$: Velocidad inicial, aplica también para cualquier unidad acompañada del subindice o ^ 0 ^ i.
-- $V_f$: Es la velocidad final, siempre y cuando este acompañada del subíndice f, sera la unidad final.
--  Δ (Delta): Tambien llamada "diferencia" resta la unidad final con la inicial. Por ejemplo en tiempo: $Δt =  s_f - s_0$
-- Segun el S.I:
+- $v_o$ ^ $v_0$ ^ $V_i$: Velocidad inicial, aplica también para cualquier unidad acompañada del subíndice o ^ 0 ^ i.
+- $V_f$: Es la velocidad final, siempre y cuando este acompañada del subíndice f, será la unidad final.
+-  Δ (Delta): También llamada "diferencia" resta la unidad final con la inicial. Por ejemplo en tiempo: $Δt =  s_f - s_0$
+- Según el S.I:
 	- El **espacio** es expresado por la **unidad** (m).
 	- La **velocidad** es expresada por **metros sobre segundos** (m/s).
 	- La **aceleración** es expresada por **metros sobre segundos cuadrados** (m/$s^2$).
