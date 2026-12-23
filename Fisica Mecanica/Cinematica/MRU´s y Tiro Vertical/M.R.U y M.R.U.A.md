@@ -178,6 +178,6 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 
 | Planeta | Valor de g |
 | ------- | ---------- |
-|         |            |
+| Luna    | 1.60       |
 
 
