@@ -75,7 +75,6 @@ $$
 v= \frac{\lambda}{s} = \frac {10m} {15s} =  0.6 \frac {m}{s}
 $$
 
-
 # Tipos de ondas
 - Mecánicas: Este tipo de ondas ==requieren de un medio por el cual se puedan propagar==, como: Gaseoso, Solido o Liquido. Perturbando las partículas del medio por el cual estas se están desplazando, además de incluir energía dentro de su propagación. Al depender directamente de los medios por el cual se propague, *no puede propagarse por el vacío*.
   Actualmente hay 2 tipos de ondas: 
