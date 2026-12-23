@@ -209,8 +209,8 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 
 ---
 # Conceptos basicos
-1. Magnitud: Es la representacion numerica de un objeto, sustancia o cantidad.
-2. Cantidad fisica: Es la naturaleza fisica de una cantidad, por ejemplo los segundos, horas o dias cuando se miden, su dimension es el tiempo (t).
+1. Magnitud: Es la representación numerica de un objeto, sustancia o cantidad.
+2. Cantidad fisica: Es la naturaleza fisica de una cantidad, por ejemplo los segundos, horas o días cuando se miden, su dimensión es el tiempo (t).
 3. En la fisica se usan 3 tipos de sistemas de coordenadas para poder ubicarse en un punto tridimensional, usando asi también, tres puntos que son llamados coordenadas. Estas mismas coordenadas pueden ser representadas por nombres o etiquetas que se usan para identificar un punto. 
    Los sistemas de coordenadas usados son:
    - [[Plano Cartesiano]]: Se identifica un punto cualquiera *P* en el espacio con las coordenadas *x, y, z* quedando así: *P(x ,y, z)*.
@@ -221,7 +221,7 @@ Ahora, hay ciertas condiciones con respecto a la multiplicación de dichos vecto
 3. Desplazamiento. Es la *diferencia* ($\Delta$) entre los vectores de posición final y inicial, siendo en otras palabras cuanto cambio la posición del objeto en dos instantes. 
 4. Velocidad: Es la distancia que avanzo un objeto en cierto tiempo.
    - Velocidad media: Este es un vector que contempla solamente 2 puntos (inicio y final) de la medida. Se saca por medio de la siguiente formula: $V_m  = \frac{\Delta \vec r}{\Delta t}$
-   - Velocidad instantanea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo maximo posible a $t_1$ 
+   - Velocidad instantánea: Es la pendiente que hay entre $t_1$ y $t_2$, siendo esta siempre un numero ya que el tiempo 2 se puede acercar lo máximo posible a $t_1$ 
 1. Aceleración: Esta explica el ritmo de cambio de la velocidad. Expresada como $m/s^2$ dice que cuanto recorre el objeto por segundo en cada segundo que pasa. 
 2. Tipos de energías
    - Energía potencial: Se le asocia a la altura inicial del objeto.
