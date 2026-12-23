@@ -179,6 +179,7 @@ La aceleración gravitacional es la fuerza con la que se atraen al centro de un 
 | Planeta  | Valor de g $(m/^2)$ |
 | -------- | ------------------- |
 | Luna     | 1,60                |
-| Mercurio |                     |
+| Mercurio | 2,80                |
+|          |                     |
 
 
