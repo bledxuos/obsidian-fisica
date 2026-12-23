@@ -109,7 +109,7 @@ Si el valor durante el movimiento es 0, es porque la velocidad siempre es consta
 En aquellos casos en donde la posición inicial es cero ($x_o$ = 0), la distancia recorrida y la posición serán iguales y su valor será: 
 
 $$
-s = v * t
+s = v  \cdot t
 $$
 
 ### Posición
