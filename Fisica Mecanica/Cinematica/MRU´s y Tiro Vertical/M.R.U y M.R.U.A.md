@@ -198,7 +198,7 @@ $$
 $y$ es la posición final.
 $t$ es el tiempo.
 $g$ es la aceleración gravitacional.
-$v$ es la velocidad
+$v$ es la velocidad.
 
 ### Velocidad
 
@@ -213,3 +213,5 @@ $$
 $y$ es la posición final.
 $t$ es el tiempo.
 $g$ es la aceleración gravitacional.
+$v$ es la velocidad.
+
