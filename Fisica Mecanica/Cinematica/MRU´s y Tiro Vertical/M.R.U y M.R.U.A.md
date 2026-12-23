@@ -195,8 +195,8 @@ $$
 y_f = y_i + v_it+ \frac {1}{2}gt^2
 $$
 
-y es la posición final.
-t es el tiempo
+$y$ es la posición final.
+$t$ es el tiempo
 
 ### Velocidad
 
