@@ -1,32 +1,32 @@
-¿Que es la física?
-Tambien conocida como [[Filosofia natural]] es la ciencia que [[estudia los componentes de la materia]], desde lo mas pequeño (cuantico) hasta lo mas grande (universo). 
+¿Qué es la física?
+También conocida como [[Filosofía natural]], es la ciencia que [[estudia los componentes de la materia]], desde lo más pequeño (cuántico) hasta lo más grande (universo).
 
-En otras palabras **estudian las mecanicas del mundo**, desde el movimiento hasta sus interacciones fisicas, estudiando la energia, la materia, el tiempo, las leyes fundamentales, etc.
-La fisica se divide en 4 ramas principales: 
-1. Mecanica clasica: Esta se encarga de estudiar los movimientos que se pueden ver de los cuerpos exteriores que tienen velocidades inferiores a la de la luz
-2. Mecanica relativista: Esta fundamentada en las leyes de Albert Einstein, buscando describir fenomenos que estan dentro del marco relativista especial, que describe el comportamiento de cuerpos con velocidades cercanas a la de la luz, tambien agrega la teoria general de la relatividad la cual consiste en una formulacion teorica para el campo gravitatorio (gravedad)
-3. Teoria cuantica de campos: 
-   Es la rama física que trata de representar los campos magneticos electronicos desde una perspectiva matematica.
-4. Mecanica cuantica: Tomada de la mano con la teoria cuantica de campos, estudia los sistemas de pequeña escala, como atomos o particulas elementales. Describiendo las interacciones entre las tres fuerzas de estas escalas: fuerza fuerte, debil y electromagnetica.
+En otras palabras, **estudia las mecánicas del mundo**, desde el movimiento hasta sus interacciones físicas, estudiando la energía, la materia, el tiempo, las leyes fundamentales, etc.
+La física se divide en 4 ramas principales:
+1. Mecánica clásica: Esta se encarga de estudiar los movimientos que se pueden ver de los cuerpos exteriores que tienen velocidades inferiores a la de la luz.
+2. Mecánica relativista: Está fundamentada en las leyes de Albert Einstein, buscando describir fenómenos que están dentro del marco relativista especial, que describe el comportamiento de cuerpos con velocidades cercanas a la de la luz; también agrega la teoría general de la relatividad, la cual consiste en una formulación teórica para el campo gravitatorio (gravedad).
+3. Teoría cuántica de campos:
+   Es la rama física que trata de representar los campos magnéticos y eléctricos desde una perspectiva matemática.
+4. Mecánica cuántica: Tomada de la mano con la teoría cuántica de campos, estudia los sistemas de pequeña escala, como átomos o partículas elementales, describiendo las interacciones entre las tres fuerzas de estas escalas: fuerza fuerte, débil y electromagnética.
 
-Ademas la fisica posee diferentes ramas mas externas como:
-- acustica: Estudia la naturaleza del sonido: su propagacion, origen o altura por ejemplo.
-- Astrofisica: Estudia los astros, como: sus propiedades, origen o evolucion por medio de las leyes de la fisica.
-- Biofísica: Estudia las leyes fisicas que mueven los fenomenos biologicos y los estados fisicos de todos los seres vivos.
-- Electromagnetismo: Estudia los genomenos electricos y magneticos de la materia y sus campos de energia magnetica que existen en el espacio.
-- Física nuclear: Estudia el comportamiento y las propiedades de los nucleos atomico.
-- Mecanica de solidos: Estudia principalmente los movimientos de los cuerpos.
-- Mecanica de fluidos: Estudia las dinamicas de los fluidos: liquidos y gases.
-- Optica: Estudia la luz y los fenómenos y relacionados: su naturaleza, propagación, propiedades, etc.
+Además, la física posee diferentes ramas más externas como:
+- Acústica: Estudia la naturaleza del sonido: su propagación, origen o altura, por ejemplo.
+- Astrofísica: Estudia los astros, como sus propiedades, origen o evolución por medio de las leyes de la física.
+- Biofísica: Estudia las leyes físicas que mueven los fenómenos biológicos y los estados físicos de todos los seres vivos.
+- Electromagnetismo: Estudia los fenómenos eléctricos y magnéticos de la materia y sus campos de energía magnética que existen en el espacio.
+- Física nuclear: Estudia el comportamiento y las propiedades de los núcleos atómicos.
+- Mecánica de sólidos: Estudia principalmente los movimientos de los cuerpos.
+- Mecánica de fluidos: Estudia las dinámicas de los fluidos: líquidos y gases.
+- Óptica: Estudia la luz y los fenómenos relacionados: su naturaleza, propagación, propiedades, etc.
 - Termodinámica: Estudia las relaciones entre el calor, trabajo, temperatura o propiedades, etc.
 - Cosmología: Estudia el origen del universo y las leyes que lo rigen.
 - Mecánica cuántica: Estudia las partículas fundamentales de la materia: átomos y partículas subatómicas.
 
-En conclusión: La rama de la fisica es el estudio de las mecanicas del mundo, de como se mueven, de sus interacciones entre otros y con nosotros.
+En conclusión: La rama de la física es el estudio de las mecánicas del mundo, de cómo se mueven, de sus interacciones entre sí y con nosotros.
 
 ---
 
-# Conceptos basicos
+# Conceptos básicos
 ## Unidades de medida
 Son aquellas unidades que nos permiten medir las cosas que nos rodean, la energía, la velocidad, la luz, el sonido, etc. 
 
