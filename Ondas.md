@@ -60,7 +60,9 @@ $$
 Se tiene una onda con una *velocidad de 340 m/s* en el aire a temperatura normal junto con una longitud de onda de 2 m, ¿Cuál es la cantidad de oscilaciones que hace la onda por segundo?
 #### Solución
 Si nos pregunta la C. de oscilaciones, nos esta preguntado es la frecuencia, para lo cual podemos sacar de diferentes maneras, en este caso como tenemos su velocidad (340 m/s) y longitud ($\lambda$ = 2m) lo que tenemos que haces es dividir estas dos para saber su frecuencia:
-$$Fr=\frac{v}{\lambda} =\frac{340 \frac{m}{s}}{2 m} = 170 \frac{osc}{s} = 170 Hz$$
+
+$$
+Fr=\frac{v}{\lambda} =\frac{340 \frac{m}{s}}{2 m} = 170 \frac{osc}{s} = 170 Hz$$
 ### Rapidez de propagación
 En una fiesta se tiene un parlante que emite ondas con una longitud de 10 m y un periodo de 15 s, ¿Cuál es la rapidez de propagación de las ondas del parlante?
 #### Solución
